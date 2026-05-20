@@ -1,0 +1,268 @@
+{
+  "workbench.iconTheme": "vscode-icons",
+  "security.workspace.trust.untrustedFiles": "open",
+  "git.enableSmartCommit": true,
+  "editor.formatOnSave": true,
+  "ruff.importStrategy": "useBundled",
+  "editor.defaultFormatter": "charliermarsh.ruff",
+  "vsicons.dontShowNewVersionMessage": true,
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "terminal.integrated.persistentSessionReviveProcess": "onExitAndWindowClose",
+  "terminal.integrated.inheritEnv": true,
+  "accessibility.signals.terminalBell": {
+    "sound": "on",
+    "announcement": "auto"
+  },
+  "react-native-tools.showUserTips": false,
+  "editor.inlayHints.fontFamily": "Courier New",
+  "editor.inlayHints.fontSize": 11,
+  "editor.quickSuggestions": {
+    "strings": "on"
+  },
+  "workbench.colorCustomizations": {
+    "editorInlayHint.foreground": "#adadadf0",
+    "editorInlayHint.background": "#3d3d3d48",
+    "editorCursor.foreground": "#786f86"
+  },
+  "workbench.colorTheme": "One Dark Pro Darker",
+  "settingsSync.ignoredSettings": [],
+  "files.autoSaveDelay": 1000,
+  "vim.useSystemClipboard": true,
+  "vim.smartRelativeLine": true,
+  "vim.ignorecase": true,
+  "vim.leader": "<space>",
+  "vim.normalModeKeyBindingsNonRecursive": [
+    {
+      "before": ["<leader>", "x"],
+      "commands": ["workbench.action.moveEditorToNextGroup"]
+    },
+    {
+      "before": ["<leader>", "r"],
+      "commands": ["editor.action.rename"]
+    },
+    {
+      "before": ["<leader>", "g", "d"],
+      "commands": ["editor.action.peekDefinition"]
+    },
+    {
+      "before": ["<leader>", "c", "a"],
+      "commands": ["editor.action.showHover"]
+    },
+    {
+      "before": ["d"],
+      "after": ["\"", "_", "d"]
+    },
+    {
+      "before": ["D"],
+      "after": ["\"", "_", "D"]
+    },
+    {
+      "before": ["d", "d"],
+      "after": ["\"", "_", "d", "d"]
+    }
+  ],
+  "vim.insertModeKeyBindings": [
+    {
+      "before": ["j", "k"],
+      "after": ["<Esc>"]
+    },
+    {
+      "before": ["<C-c>"],
+      "after": ["<Esc>"]
+    }
+  ],
+  "vim.normalModeKeyBindings": [
+    {
+      "before": ["<C-c>"],
+      "after": ["<Esc>"]
+    },
+    {
+      "before": ["<C-]>"],
+      "commands": ["workbench.action.nextEditor"]
+    },
+    {
+      "before": ["<C-[>"],
+      "commands": ["workbench.action.previousEditor"]
+    },
+    {
+      "before": ["<leader>", "<leader>"],
+      "after": ["z", "z"]
+    },
+    {
+      "before": ["<leader>", "a"],
+      "commands": ["vscode-harpoon.addEditor"]
+    },
+    {
+      "before": ["<leader>", "e"],
+      "commands": ["vscode-harpoon.editEditors"]
+    },
+    {
+      "before": ["<leader>", "p", "e"],
+      "commands": ["vscode-harpoon.editorQuickPick"]
+    },
+    {
+      "before": ["<leader>", "1"],
+      "commands": ["vscode-harpoon.gotoEditor1"]
+    },
+    {
+      "before": ["<leader>", "2"],
+      "commands": ["vscode-harpoon.gotoEditor2"]
+    },
+    {
+      "before": ["<leader>", "3"],
+      "commands": ["vscode-harpoon.gotoEditor3"]
+    },
+    {
+      "before": ["<leader>", "4"],
+      "commands": ["vscode-harpoon.gotoEditor4"]
+    }
+  ],
+  "vim.visualModeKeyBindingsNonRecursive": [
+    {
+      "before": ["<C-c>"],
+      "after": ["<Esc>"]
+    },
+    {
+      "before": ["J"],
+      "commands": ["editor.action.moveLinesDownAction"]
+    },
+    {
+      "before": ["K"],
+      "commands": ["editor.action.moveLinesUpAction"]
+    },
+    {
+      "before": ["d"],
+      "after": ["\"", "_", "d"]
+    },
+    {
+      "before": ["D"],
+      "after": ["\"", "_", "D"]
+    },
+    {
+      "before": ["d", "d"],
+      "after": ["\"", "_", "d", "d"]
+    }
+  ],
+  "editor.lineNumbers": "relative",
+  "oneDarkPro.color": {
+    "coral": "#d19a66",
+    "fountainBlue": "#61afef",
+    "malibu": "#56b6c2",
+    "whiskey": "#e06c75"
+  },
+  "files.exclude": {
+    "__pycache__": true,
+    ".idea": true,
+    "**/__pycache__": true
+  },
+  "lldb.library": "/Applications/Xcode.app/Contents/SharedFrameworks/LLDB.framework/Versions/A/LLDB",
+  "[swift]": {},
+  "[go]": {
+    "editor.defaultFormatter": "golang.go",
+    "editor.insertSpaces": false,
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    }
+  },
+  "gopls": {
+    "ui.semanticTokens": true
+  },
+  "C_Cpp.default.compilerPath": "/usr/bin/clang",
+  "code-runner.runInTerminal": true,
+  "files.associations": {
+    "*.css": "tailwindcss"
+  },
+  "tailwindCSS.includeLanguages": {
+    "rust": "html"
+  },
+  "window.zoomLevel": 1,
+  "[python]": {
+    "diffEditor.ignoreTrimWhitespace": false,
+    "editor.formatOnType": true,
+    "editor.wordBasedSuggestions": "off"
+  },
+  "liveServer.settings.donotShowInfoMsg": true,
+  "[xml]": {
+    "editor.defaultFormatter": "DotJoshJohnson.xml"
+  },
+  "tailwindCSS.classAttributes": [
+    "class",
+    "className",
+    "ngClass",
+    ".*Class",
+    ".*ClassName"
+  ],
+  "liveServer.settings.donotVerifyTags": true,
+  "rust-analyzer.inlayHints.chainingHints.enable": false,
+  "rust-analyzer.inlayHints.closingBraceHints.enable": false,
+  "rust-analyzer.inlayHints.parameterHints.enable": false,
+  "rust-analyzer.inlayHints.renderColons": false,
+  "rust-analyzer.inlayHints.typeHints.enable": false,
+  "aws.codeWhisperer.importRecommendation": false,
+  "editor.renderWhitespace": "none",
+  "rust-analyzer.check.overrideCommand": null,
+  "rust-analyzer.check.command": "clippy",
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer"
+  },
+  "[cpp]": {
+    "editor.wordBasedSuggestions": "off",
+    "editor.suggest.insertMode": "replace",
+    "editor.semanticHighlighting.enabled": true,
+    "editor.defaultFormatter": "ms-vscode.cpptools"
+  },
+  "aws.suppressPrompts": {
+    "yamlExtPrompt": true
+  },
+  "cmake.configureOnOpen": true,
+  "cmake.showOptionsMovedNotification": false,
+  "C_Cpp.vcFormat.newLine.beforeOpenBrace.function": "sameLine",
+  "C_Cpp.default.intelliSenseMode": "macos-gcc-arm64",
+  "go.toolsManagement.autoUpdate": true,
+  "C_Cpp.clang_format_style": "Visual Studio",
+  "C_Cpp.vcFormat.space.afterCastCloseParenthesis": true,
+  "C_Cpp.formatting": "vcFormat",
+  "C_Cpp.vcFormat.indent.caseContentsWhenBlock": true,
+  "C_Cpp.vcFormat.space.insertAfterSemicolon": true,
+  "C_Cpp.vcFormat.newLine.closeBraceSameLine.emptyType": true,
+  "C_Cpp.vcFormat.indent.lambdaBracesWhenParameter": false,
+  "C_Cpp.vcFormat.newLine.closeBraceSameLine.emptyFunction": true,
+  "extensions.experimental.affinity": {
+    "vscodevim.vim": 1
+  },
+  "amazonQ.importRecommendationForInlineCodeSuggestions": false,
+  "amazonQ.suppressPrompts": {
+    "codeWhispererConnectionExpired": true,
+    "amazonQChatDisclaimer": true
+  },
+  "mjml.autoPreview": true,
+  "mjml.previewBackgroundColor": "white",
+  "[jsonc]": {
+    "editor.quickSuggestions": {
+      "strings": true
+    },
+    "editor.suggest.insertMode": "replace"
+  },
+  "editor.minimap.enabled": false,
+  "cmake.pinnedCommands": [
+    "workbench.action.tasks.configureTaskRunner",
+    "workbench.action.tasks.runTask"
+  ],
+  "cmake.cmakePath": "/opt/homebrew/bin/cmake",
+  "cmake.showConfigureWithDebuggerNotification": false,
+  "terminal.integrated.defaultProfile.osx": "zsh",
+  "terminal.integrated.profiles.osx": {
+    "zsh": {
+      "path": "/bin/zsh",
+      "args": ["-l", "-i"]
+    }
+  },
+  "cmake.deleteBuildDirOnCleanConfigure": true,
+  "python.analysis.typeCheckingMode": "standard",
+  "docker.extension.enableComposeLanguageServer": false,
+  "diffEditor.ignoreTrimWhitespace": false,
+  "chatgpt.commentCodeLensEnabled": false,
+  "chat.viewSessions.orientation": "stacked",
+  "chat.disableAIFeatures": true
+}
