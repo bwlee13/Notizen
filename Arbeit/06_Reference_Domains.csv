@@ -1,0 +1,12 @@
+Domain Name,Allowed Value,Description
+product_bucket,Mortgage,MSP/core mortgage unless active vendor override.
+product_bucket,HE,SHAW/core home equity unless active vendor override.
+product_bucket,LSBO,Owned loan serviced by others vendor bucket.
+product_bucket,Subservicing,Subservicing vendor bucket.
+source_system,MSP,Mortgage servicing platform.
+source_system,SHAW,Home equity servicing platform.
+source_system,LSBO,Vendor serviced-by-others source.
+source_system,SUBSERV,Subservicing vendor source.
+loan_type,FHA,"LOAN_TYPE_CD in 1,5,7."
+loan_type,VA,LOAN_TYPE_CD = 4.
+loan_type,USDA,"LOAN_TYPE_CD in 3,8."

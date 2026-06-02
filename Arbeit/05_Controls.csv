@@ -1,0 +1,9 @@
+Control ID,Control Type,Severity,Rule,Applies To,Expected Result,Failure Action
+C001,Duplicate key,Hard fail,COUNT(*) = COUNT(DISTINCT asset_record_key),Curated table by rpt_dt,0 duplicates,Fail pipeline and retain prior successful curated partition.
+C002,Required null,Hard fail,"Required fields asset_record_key, source_system, product_bucket, ln_no, rpt_dt, hlads_bus_dt, hlads_load_tmstp are not null.",All rows,100% populated,Fail if any missing.
+C003,Domain,Hard fail,source_system and product_bucket values are in approved domains.,All rows,No invalid values,Fail and route invalid rows to exception table.
+C004,Date validity,Warning/Hard fail by field,orig_dt <= rpt_dt; mat_dt >= orig_dt when populated.,Applicable rows,No invalid date sequences,Hard fail if material; otherwise exception report.
+C005,Count reconciliation,Hard fail,Curated row counts by source_system/rpt_dt equal authoritative candidate counts after documented suppressions.,All rows,Counts tie within 0 tolerance unless approved exclusions exist.,Fail and publish reconciliation variance.
+C006,Amount reconciliation,Hard fail,"SUM(draw_amt), SUM(avail_amt) tie to SHAW source control totals for HE rows.",HE,Amounts tie within rounding tolerance.,Fail if outside tolerance.
+C007,Late arriving data,Warning,Rows with source as_of_dt different from pipeline business date are tracked.,All rows,Explained variances only.,Continue with exception log unless threshold breached.
+C008,Vendor suppression audit,Hard fail,Core rows suppressed due to active vendor override are written to audit with reason code.,LSBO/Subservicing overlaps,Suppressed count equals overlap count.,Fail if suppression lineage missing.

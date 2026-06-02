@@ -1,0 +1,9 @@
+Source System,Source Object,Source Type,Product Bucket,Key Fields,Business Date Field,Incremental/SCD2 Notes,Expected Use
+MSP,MSPBDEYYYYMMDD.txt,File,Mortgage,"LOAN_NO, AS_OF_DT",AS_OF_DT,Daily file; land raw then sanitized; use active daily row.,"Direct move fields: LN_NO, RPT_DT, ORIG_DT, MAT_DT."
+SSDM,SSDM.MSP_LOANS_HIST,DB table,Mortgage,"ln_no, acct_no, client_no, as_of_dt",as_of_dt,SCD2 current/effective filter required in Sanitized.,Mortgage loan attributes and loan_type decode.
+SSDM,SSDM.MSP_ACCTS,DB table,Mortgage,"acct_no, client_no, as_of_dt",as_of_dt,Use current active record for report date.,Mortgage delinquency and borrower account data.
+SHAW,SHAW.DLY_ACCNTS_HIST,DB table,HE,"LOAN_NO, AS_OF_DT",AS_OF_DT,Daily history; select report-date row.,"HE base population, draw/available amounts."
+SHAW,SHAW.DELINQ_ACCT,DB table,HE,"loan_no, acct_no, client_no, as_of_dt",as_of_dt,Use matching report-date row.,HE delinquency enrichment.
+MODE,MODE.BORROWER_DETAILS,DB table,All fallback/enrichment,"ln_no, acct_no, client_no, origination_dt",origination_dt/create/update timestamp,Use latest valid origination detail; not authoritative for active servicing population.,Fallback origination date and borrower/collateral attributes.
+LSBO,LSBO.LOAN_DAILY,Vendor file/table,LSBO,"LN_NO, vendor_loan_id, AS_OF_DT",AS_OF_DT,Active vendor loan overrides core MSP/SHAW for same LN_NO.,Serviced-by-others population.
+SUBSERV,SUBSERV.LOAN_DAILY,Vendor file/table,Subservicing,"LN_NO, vendor_loan_id, AS_OF_DT",AS_OF_DT,Active vendor loan overrides core MSP/SHAW for same LN_NO.,Subservicing population.
