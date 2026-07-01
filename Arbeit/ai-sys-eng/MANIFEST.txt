@@ -1,0 +1,16 @@
+Claude Code BigQuery Metadata Skill + Hook package manifest
+Generated: 2026-07-01T16:57:55Z
+
+.claude/hooks/bq_guard.py
+.claude/settings.example.json
+.claude/skills/gcp-bigquery-metadata/SKILL.md
+.claude/skills/gcp-bigquery-metadata/references/bigquery-metadata-patterns.md
+.claude/skills/gcp-bigquery-metadata/scripts/bq_table_context.py
+MANIFEST.txt
+README.md
+claude/hooks/bq_guard.py
+claude/settings.example.json
+claude/skills/gcp-bigquery-metadata/SKILL.md
+claude/skills/gcp-bigquery-metadata/references/bigquery-metadata-patterns.md
+claude/skills/gcp-bigquery-metadata/scripts/bq_table_context.py
+install.sh
