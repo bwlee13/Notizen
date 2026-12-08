@@ -1,0 +1,4 @@
+interface:
+  display_name: "Geist Graph Engineering"
+  short_description: "Design inspectable agent execution graphs"
+  default_prompt: "Use $geist-graph-engineering to design the simplest inspectable execution graph for this workflow."
